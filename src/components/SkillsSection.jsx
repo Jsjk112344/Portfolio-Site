@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { skillCategories, certifications } from "@/data/content";
 
@@ -6,7 +6,7 @@ const SkillsSection = () => {
   return (
     <section id="skills" className="section-padding">
       <div className="max-w-7xl mx-auto">
-        <motion.div
+        <Motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -15,11 +15,11 @@ const SkillsSection = () => {
         >
           <p className="section-label">Expertise</p>
           <h2 className="section-heading">Skills & Certifications</h2>
-        </motion.div>
+        </Motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16">
           {/* Skills */}
-          <motion.div
+          <Motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -43,10 +43,10 @@ const SkillsSection = () => {
                 </div>
               </div>
             ))}
-          </motion.div>
+          </Motion.div>
 
           {/* Certifications */}
-          <motion.div
+          <Motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -77,7 +77,7 @@ const SkillsSection = () => {
                 </div>
               </a>
             ))}
-          </motion.div>
+          </Motion.div>
         </div>
       </div>
     </section>

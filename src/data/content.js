@@ -14,7 +14,7 @@ import osepBadge from "@/assets/osep.png";
 export const siteConfig = {
   name: "Justin Soon",
   logo: "JS",
-  title: "Founder · Builder · Hacker",
+  title: "Offensive security & AI systems",
   email: "jienkhye01@gmail.com",
   github: "https://github.com/Jsjk112344",
   linkedin: "https://www.linkedin.com/in/justin-soon-558372212/",
@@ -22,11 +22,11 @@ export const siteConfig = {
 };
 
 export const heroData = {
-  subtitle: "FOUNDER · BUILDER · HACKER",
+  subtitle: "OFFENSIVE SECURITY & AI SYSTEMS",
   firstName: "Justin",
   lastName: "Soon",
   description:
-    "Building Ducket, a vertical SaaS for live event organizers. Full-stack developer with expertise in offensive cybersecurity (OSCP, OSEP) and machine learning.",
+    "Penetration testing, offensive security, and building secure systems and AI tools. Co-founder and CTO at Ducket.",
   image: heroImg,
 };
 
@@ -482,7 +482,7 @@ export const experience = [
     location: "Singapore",
     period: "2025 - Present",
     description:
-      "Co-founded a vertical SaaS for live event organizers, with an on-chain attendance graph as the moat. Architected the full platform: four apps from one Vite codebase, ~84 Supabase edge functions, Stripe Connect payouts, custodial wallets with sponsored gas. ~93 users, 16 organizers, 5 events run as of May 2026.",
+      "Co-founded Ducket. Building sponsor and exhibitor research tools, evidence pipelines, and the product controls around AI agents. Earlier work included event ticketing, check-in, and attendance records.",
   },
   {
     title: "Cybersecurity Engineer (Offensive Security)",
@@ -490,7 +490,7 @@ export const experience = [
     location: "Singapore",
     period: "Jan 2026 - Jun 2026",
     description:
-      "Developing an AI-assisted framework using LLMs to generate MITRE ATT&CK TTP implementations. Building RAG system with Qdrant hybrid search and automated compilation pipelines.",
+      "Worked on AI-assisted adversary simulation using MITRE ATT&CK techniques, retrieval with Qdrant, compilation, binary analysis, and runtime telemetry.",
   },
   {
     title: "Machine Learning Engineer Intern",

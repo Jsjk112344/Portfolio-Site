@@ -1,58 +1,19 @@
-import { motion } from "framer-motion";
-import { experience } from "@/data/content";
+import { Link } from 'react-router-dom';
+import { ArrowRight, ArrowDown } from 'lucide-react';
+import { experience, siteConfig } from '../data/content';
 
-const ExperienceSection = () => {
-  return (
-    <section id="experience" className="section-padding">
-      <div className="max-w-7xl mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
-        >
-          <p className="section-label">Experience</p>
-          <h2 className="section-heading">Where I've Worked</h2>
-        </motion.div>
-
-        <div className="max-w-3xl space-y-0">
-          {experience.map((item, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.08 }}
-              className="relative pl-8 pb-10 last:pb-0 border-l border-border"
-            >
-              {/* Timeline dot */}
-              <div className="absolute left-0 top-1 -translate-x-1/2 w-3 h-3 rounded-full bg-accent border-2 border-background" />
-
-              <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-2">
-                <div>
-                  <h3 className="text-lg font-semibold text-foreground">
-                    {item.title}
-                  </h3>
-                  <p className="text-sm text-accent">
-                    {item.company}
-                    <span className="text-muted"> · {item.location}</span>
-                  </p>
-                </div>
-                <span className="text-xs font-mono text-muted whitespace-nowrap">
-                  {item.period}
-                </span>
-              </div>
-
-              <p className="text-sm text-muted leading-relaxed">
-                {item.description}
-              </p>
-            </motion.div>
-          ))}
-        </div>
+export default function ExperienceSection() {
+  return <section id="experience" className="profile-area" tabIndex="-1" aria-labelledby="profile-heading">
+    <div className="profile-inner shell">
+      <div className="profile-intro"><h2 id="profile-heading">Profile</h2>
+        <p>I work across penetration testing, offensive security, and product engineering. I’m interested in how systems fail under pressure, and how to build controls that survive more than a convincing demo.</p>
+        <p>At Ducket, I build AI tools for sponsor research: finding evidence, preserving context, and helping an event team decide what to do next.</p>
+        <p>I use Claude Code and Codex heavily. I’m still asking which parts of a problem actually need a model, and who bears the costs when we use one.</p>
+        <Link className="text-action" to="/notes">Read my notes <ArrowRight size={17} aria-hidden="true" /></Link>
       </div>
-    </section>
-  );
-};
-
-export default ExperienceSection;
+      <div className="experience-list"><h3>Experience</h3><ul>{experience.map((job) => <li key={job.company}><div><strong>{job.company}</strong><span>{job.title}</span></div><span className="job-period">{job.period.replaceAll(' - ', ' – ')}</span></li>)}</ul>
+        <a className="text-action" href={siteConfig.resumePath} target="_blank" rel="noopener noreferrer">Download résumé <ArrowDown size={17} aria-hidden="true" /></a>
+      </div>
+    </div>
+  </section>;
+}
